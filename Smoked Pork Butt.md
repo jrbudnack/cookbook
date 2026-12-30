@@ -1,3 +1,5 @@
+# Smoked Pork Butt
+
 Source:  https://heygrillhey.com/simple-smoked-pulled-pork/
 
 5 lb pork butt @ 275-300F

@@ -1,3 +1,5 @@
+# Sweet Rub
+
 Source: [https://heygrillhey.com/best-sweet-rub-grilled-pork-chicken](https://heygrillhey.com/best-sweet-rub-grilled-pork-chicken)
 ## Ingredients
 * ¼ cup dark brown sugar

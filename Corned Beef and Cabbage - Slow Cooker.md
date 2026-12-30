@@ -1,3 +1,4 @@
+# Corned Beef and Cabbage - Slow Cooker
 ## Ingredients
 - 1 (5-pound) corned beef brisket, with seasoning packet
 - 1 cup stout beer, (such as Guinness)
