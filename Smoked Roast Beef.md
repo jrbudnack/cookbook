@@ -31,10 +31,12 @@ At a standard smoking temperature of **225°F to 250°F** (targeting a medium-ra
 
 ## Instructions
 1. Crush cumin and coriander seeds in mortar and pestle for best flavor.  Mix all spices together
-2. Pre-heat smoker between 225 and 250
+2. Pre-heat smoker between 225F and 250F
 3. Rub spice mix on roast until covered
 4. Insert probe(s)
 5. Place in smoker, spritz
 6. Add hickory chips
 7. Spritz every hour
-8. 
+8. Smoke until roast reaches 145F
+9. Rest for 25 min.
+10. Slice against the grain and serve
