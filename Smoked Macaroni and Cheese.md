@@ -25,7 +25,7 @@
 	- JRB:  Use a big pot, not the largest saucepan.  You need a lot of headroom for the cheese.  You can also boil the macaroni first in your largest pot and empty it out then use it for the roux
 - **Finish making the sauce.** Carefully pour in the half and half and bring the sauce up to a boil while whisking. Reduce the heat and whisk in the cream cheese until smooth. Lastly, whisk in the cheddar cheese and gouda cheese and stir until melted.
 - **Add the noodles.** Turn off the heat and pour in the cooked macaroni noodles. Stir gently until the noodles are coated by the cheese sauce.
-- **Make the breadcrumb topping.** Combine the melted butter, sweet rub, and panko bread crumbs in a small bowl. Sprinkle over the top of the mac and cheese.
+- **Make the breadcrumb topping (Optional).** Combine the melted butter, sweet rub, and panko bread crumbs in a small bowl. Sprinkle over the top of the mac and cheese.
 	- JRB:  If transferring to crock pot to keep warm, bake the bread crumbs in the oven at 350 for 5 minutes and keep them in a separate bowl so they don't get soggy
 - **Smoke.** Place the skillet in the smoker, close the lid, and smoke for 1 hour. You can smoke for up to 2 hours if you want a stronger smoker flavor, but the noodles will take on quite a bit of smoke fairly quickly.
 - **Enjoy.** Remove the smoked mac and cheese from the smoker. Serve it while it is still warm and the cheese is nice and melty!

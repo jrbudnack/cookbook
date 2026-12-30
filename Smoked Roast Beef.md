@@ -12,6 +12,8 @@ At a standard smoking temperature of **225°F to 250°F** (targeting a medium-ra
 
 - **5 lb roast.** 3 to 3.5 hours [[1](https://qualitygrillparts.com/traeger-top-round-roast/)]
 
+Multiples:  Time smoking to the largest roast, plus add 10-20%
+
 ## Ingredients
 #### Rub
 * 3 tablespoons Smoked Paprika
