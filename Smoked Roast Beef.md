@@ -30,5 +30,11 @@ At a standard smoking temperature of **225°F to 250°F** (targeting a medium-ra
 * 1 shot whiskey
 
 ## Instructions
-1. Remove beef from fridge and bring to room temperature
-2. 
+1. Crush cumin and coriander seeds in mortar and pestle for best flavor.  Mix all spices together
+2. Pre-heat smoker between 225 and 250
+3. Rub spice mix on roast until covered
+4. Insert probe(s)
+5. Place in smoker, spritz
+6. Add hickory chips
+7. Spritz every hour
+8. 
