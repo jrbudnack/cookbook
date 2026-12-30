@@ -1,3 +1,34 @@
 # Smoked Roast Beef
 
-Source: 
+Source: https://petersfoodadventures.com/smoked-roast-beef/
+
+Estimated Cook Times (Per Roast)
+
+At a standard smoking temperature of **225°F to 250°F** (targeting a medium-rare pull temperature of 130°F): [[1](https://qualitygrillparts.com/traeger-top-round-roast/), [2](https://barracksbbqllc.com/blogs/recipes/precision-strike-round-how-to-smoke-top-round)]
+
+- **3 lb roast.** 2 to 2.5 hours
+
+- **4 lb roast.** 2.5 to 3 hours
+
+- **5 lb roast.** 3 to 3.5 hours [[1](https://qualitygrillparts.com/traeger-top-round-roast/)]
+
+## Ingredients
+#### Rub
+* 3 tablespoons Smoked Paprika
+- 2 tablespoons Brown Sugar
+- 2 tablespoons Ground Black Pepper
+- 1 tablespoon Cumin Seeds
+- 1 tablespoon Coriander Seeds
+- 1 tablespoon Salt
+- 1 tablespoon Garlic Powder
+- 1 tablespoon Onion Powder
+- 2 teaspoons Dried Oregano
+- ½ teaspoon Chili Powder (optional)
+#### Spritz
+* 1 cup apple cider vinegar
+* 2 tbsp Worcestershire Sauce
+* 1 shot whiskey
+
+## Instructions
+1. Remove beef from fridge and bring to room temperature
+2. 
