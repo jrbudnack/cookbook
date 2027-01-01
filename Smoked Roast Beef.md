@@ -12,6 +12,12 @@ At a standard smoking temperature of **225°F to 250°F** (targeting a medium-ra
 
 - **5 lb roast.** 3 to 3.5 hours [[1](https://qualitygrillparts.com/traeger-top-round-roast/)]
 
+NOTE:  cook to the desired temperature- at least 140f.  Do not rely on carry over cooking out of the smoker because of the low and slow temps we use here.
+
+If needed, you can remove at 130-133 and finish in the oven at 300f
+
+
+
 Multiples:  Time smoking to the largest roast, plus add 10-20%
 
 ## Ingredients
